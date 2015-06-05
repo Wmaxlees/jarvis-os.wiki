@@ -10,3 +10,5 @@ References:
 >https://code.google.com/p/word2vec/
 
 >http://en.wikipedia.org/wiki/Cross-validation_%28statistics%29
+
+>http://stats.stackexchange.com/questions/181/how-to-choose-the-number-of-hidden-layers-and-nodes-in-a-feedforward-neural-netw
