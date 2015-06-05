@@ -14,3 +14,5 @@ References:
 >http://stats.stackexchange.com/questions/181/how-to-choose-the-number-of-hidden-layers-and-nodes-in-a-feedforward-neural-netw
 
 >http://www.faqs.org/faqs/ai-faq/neural-nets/part1/preamble.html
+
+>http://en.wikipedia.org/wiki/Neuroevolution
