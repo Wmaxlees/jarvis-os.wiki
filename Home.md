@@ -5,7 +5,7 @@ References:
 >
 >http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/
 
->http://neuralnetworksanddeeplearning.com/chap1.html/
+>http://neuralnetworksanddeeplearning.com/chap1.html
 
 >https://code.google.com/p/word2vec/
 
@@ -20,3 +20,6 @@ References:
 
 Testing
 >https://github.com/philsquared/Catch/blob/master/docs/Readme.md
+
+Cpp
+>http://www.openoffice.org/tools/autodoc/HowToWriteDocumentation-Cpp.html
