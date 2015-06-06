@@ -16,3 +16,7 @@ References:
 >http://www.faqs.org/faqs/ai-faq/neural-nets/part1/preamble.html
 
 >http://en.wikipedia.org/wiki/Neuroevolution
+
+
+Testing
+>https://github.com/philsquared/Catch/blob/master/docs/Readme.md
