@@ -1,8 +1,7 @@
 Welcome to the jarvis-os wiki!
 
-References:
+NLP:
 
->
 >http://colah.github.io/posts/2014-07-NLP-RNNs-Representations/
 
 >http://neuralnetworksanddeeplearning.com/chap1.html
@@ -17,6 +16,7 @@ References:
 
 >http://en.wikipedia.org/wiki/Neuroevolution
 
+>http://deeplearning.net/tutorial/rnnslu.html
 
 Testing
 >https://github.com/philsquared/Catch/blob/master/docs/Readme.md
