@@ -18,6 +18,8 @@ NLP:
 
 >http://deeplearning.net/tutorial/rnnslu.html
 
+>http://www.ai-junkie.com/ann/evolved/nnt6.html
+
 Testing
 >https://github.com/philsquared/Catch/blob/master/docs/Readme.md
 
