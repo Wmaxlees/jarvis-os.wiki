@@ -23,3 +23,6 @@ Testing
 
 Cpp
 >http://www.openoffice.org/tools/autodoc/HowToWriteDocumentation-Cpp.html
+
+Logging
+>https://github.com/easylogging/easyloggingpp
